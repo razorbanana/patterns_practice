@@ -8,6 +8,7 @@
   "scripts": {
     "build": "tsc",
     "start": "npx ts-node src/index.ts",
-    "factory": "npx ts-node src/designPatterns/factory/factory.ts"
+    "factory": "npx ts-node src/designPatterns/factory/factory.ts",
+    "fib": "npx ts-node src/designPatterns/iterator/fibonacci/fibIterator.ts"
   }
 }
